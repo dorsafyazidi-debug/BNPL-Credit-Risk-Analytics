@@ -1,0 +1,1194 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/9/2026 7:31:33 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-0PMP1FI"
+  DTS:CreatorName="DESKTOP-0PMP1FI\User"
+  DTS:DTSID="{DFECE298-0E69-4B27-B361-DE378A829203}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="1036"
+  DTS:ObjectName="1_Load_Staging"
+  DTS:PackageType="5"
+  DTS:VersionBuild="13"
+  DTS:VersionGUID="{FE9B484D-6323-4223-A8DB-3C4E14E711E5}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[BNPL_CSV]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{26B73DF6-3C74-40A3-BEEC-A1839731C12E}"
+      DTS:ObjectName="BNPL_CSV">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1036"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x0022_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="<CONFIGURE_LOCAL_CSV_PATH>">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="user_id"
+              DTS:DTSID="{99B87E73-16D5-4CEE-BA3B-5C1C5A3D8469}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="age"
+              DTS:DTSID="{8BE5F754-629C-45C8-890E-17872F5E6168}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="employment_type"
+              DTS:DTSID="{BA197CF7-9A89-4411-9A8C-E1D00242BBAA}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="monthly_income"
+              DTS:DTSID="{0D5A17ED-1BCD-44D6-9185-CFF33E5BDBD5}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="credit_score"
+              DTS:DTSID="{36ED80A9-2AA3-49F8-9C0A-C6B06D98C744}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="purchase_amount"
+              DTS:DTSID="{8A7113B4-5E99-412A-8CCF-09B832081656}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="product_category"
+              DTS:DTSID="{D8774DDF-C524-49FB-8F1A-BD162A3446B5}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="bnpl_installments"
+              DTS:DTSID="{D668FB79-5557-4579-ABB5-459B33D185C6}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="repayment_delay_days"
+              DTS:DTSID="{DE4391C0-5745-4D5E-B3C3-6823705A1DB6}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="missed_payments"
+              DTS:DTSID="{2882537B-22A3-47A7-94E7-908166587041}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="default_flag"
+              DTS:DTSID="{23986705-43FE-4F81-8922-EE3E76F571EA}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="app_usage_frequency"
+              DTS:DTSID="{D8D00D35-CD85-4561-A7DA-C8B21986FC9D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="location"
+              DTS:DTSID="{32A6AC9F-8990-47AD-94AB-EBC26C7034AA}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="transaction_date"
+              DTS:DTSID="{1111F9F0-C36D-4EDA-B344-7608E7163F3B}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="debt_to_income_ratio"
+              DTS:DTSID="{627CD181-D4BD-4C3E-8510-4B4E51466DBC}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="risk_score"
+              DTS:DTSID="{F260EBE1-87AC-4185-A541-FB4B2D73B97E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000A_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="customer_segment"
+              DTS:DTSID="{5A36CB4D-AB6E-46BF-B8A9-049A224CD473}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[localhost.DW_BNPL]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{3308909B-D91F-4AC0-82B4-1BF3F599C33C}"
+      DTS:ObjectName="localhost.DW_BNPL">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=localhost;Initial Catalog=DW_BNPL;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-1_Load_Staging-{3308909B-D91F-4AC0-82B4-1BF3F599C33C}localhost.DW_BNPL;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\DFT_Load_CSV_to_Staging"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Tâche de flux de données"
+      DTS:DTSID="{A929473E-BF0C-473A-901B-7E15671DB1C6}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DFT_Load_CSV_to_Staging">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+              description="Destination OLE DB"
+              name="DST_Staging_BNPL"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowset">[dbo].[BNPL]</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Commande SQL à exécuter."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le mode utilisé pour accéder à la base de données."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.DW_BNPL]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.DW_BNPL]"
+                  description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB]"
+                  errorOrTruncationOperation="Insérer"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="Entrée de destination OLE DB">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[user_id]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="user_id"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[user_id]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[user_id]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[age]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="age"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[age]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[age]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[employment_type]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="employment_type"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[employment_type]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[employment_type]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[monthly_income]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="monthly_income"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[monthly_income]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[monthly_income]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[credit_score]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="credit_score"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[credit_score]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[credit_score]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[purchase_amount]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="purchase_amount"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[purchase_amount]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[purchase_amount]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[product_category]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="product_category"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[product_category]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[product_category]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[bnpl_installments]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="bnpl_installments"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[bnpl_installments]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[bnpl_installments]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[repayment_delay_days]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="repayment_delay_days"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[repayment_delay_days]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[repayment_delay_days]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[missed_payments]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="missed_payments"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[missed_payments]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[missed_payments]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[default_flag]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="default_flag"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[default_flag]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[default_flag]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[app_usage_frequency]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="app_usage_frequency"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[app_usage_frequency]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[app_usage_frequency]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[location]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="location"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[location]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[location]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[transaction_date]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="transaction_date"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[transaction_date]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[transaction_date]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[debt_to_income_ratio]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="debt_to_income_ratio"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[debt_to_income_ratio]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[debt_to_income_ratio]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[risk_score]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="risk_score"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[risk_score]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[risk_score]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].Columns[customer_segment]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="customer_segment"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[customer_segment]"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[customer_segment]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[user_id]"
+                      dataType="wstr"
+                      length="100"
+                      name="user_id" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[age]"
+                      dataType="wstr"
+                      length="100"
+                      name="age" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[employment_type]"
+                      dataType="wstr"
+                      length="100"
+                      name="employment_type" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[monthly_income]"
+                      dataType="wstr"
+                      length="100"
+                      name="monthly_income" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[credit_score]"
+                      dataType="wstr"
+                      length="100"
+                      name="credit_score" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[purchase_amount]"
+                      dataType="wstr"
+                      length="100"
+                      name="purchase_amount" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[product_category]"
+                      dataType="wstr"
+                      length="100"
+                      name="product_category" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[bnpl_installments]"
+                      dataType="wstr"
+                      length="100"
+                      name="bnpl_installments" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[repayment_delay_days]"
+                      dataType="wstr"
+                      length="100"
+                      name="repayment_delay_days" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[missed_payments]"
+                      dataType="wstr"
+                      length="100"
+                      name="missed_payments" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[default_flag]"
+                      dataType="wstr"
+                      length="100"
+                      name="default_flag" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[app_usage_frequency]"
+                      dataType="wstr"
+                      length="100"
+                      name="app_usage_frequency" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[location]"
+                      dataType="wstr"
+                      length="100"
+                      name="location" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[transaction_date]"
+                      dataType="wstr"
+                      length="100"
+                      name="transaction_date" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[debt_to_income_ratio]"
+                      dataType="wstr"
+                      length="100"
+                      name="debt_to_income_ratio" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[risk_score]"
+                      dataType="wstr"
+                      length="100"
+                      name="risk_score" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB].ExternalColumns[customer_segment]"
+                      dataType="wstr"
+                      length="100"
+                      name="customer_segment" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Outputs[Sortie d'erreur de destination OLE DB]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de destination OLE DB"
+                  synchronousInputId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Source du fichier plat;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;1"
+              description="Source du fichier plat"
+              localeId="1036"
+              name="SRC_BNPL_CSV"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Spécifie si les colonnes dont la longueur est zéro sont traitées comme des valeurs NULL."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom d'une colonne de sortie contenant le nom du fichier. Si aucun nom n'est spécifié, aucune colonne de sortie contenant le nom du fichier ne sera générée."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[BNPL_CSV]"
+                  connectionManagerRefId="Package.ConnectionManagers[BNPL_CSV]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat]"
+                  name="Sortie de source de fichier plat">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[user_id]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[user_id]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[user_id]"
+                      name="user_id"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[age]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[age]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[age]"
+                      name="age"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[employment_type]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[employment_type]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[employment_type]"
+                      name="employment_type"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[monthly_income]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[monthly_income]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[monthly_income]"
+                      name="monthly_income"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[credit_score]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[credit_score]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[credit_score]"
+                      name="credit_score"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[purchase_amount]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[purchase_amount]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[purchase_amount]"
+                      name="purchase_amount"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[product_category]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[product_category]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[product_category]"
+                      name="product_category"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[bnpl_installments]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[bnpl_installments]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[bnpl_installments]"
+                      name="bnpl_installments"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[repayment_delay_days]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[repayment_delay_days]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[repayment_delay_days]"
+                      name="repayment_delay_days"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[missed_payments]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[missed_payments]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[missed_payments]"
+                      name="missed_payments"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[default_flag]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[default_flag]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[default_flag]"
+                      name="default_flag"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[app_usage_frequency]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[app_usage_frequency]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[app_usage_frequency]"
+                      name="app_usage_frequency"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[location]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[location]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[location]"
+                      name="location"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[transaction_date]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[transaction_date]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[transaction_date]"
+                      name="transaction_date"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[debt_to_income_ratio]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[debt_to_income_ratio]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[debt_to_income_ratio]"
+                      name="debt_to_income_ratio"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[risk_score]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[risk_score]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[risk_score]"
+                      name="risk_score"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[customer_segment]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[customer_segment]"
+                      length="100"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].Columns[customer_segment]"
+                      name="customer_segment"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[user_id]"
+                      dataType="wstr"
+                      length="100"
+                      name="user_id" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[age]"
+                      dataType="wstr"
+                      length="100"
+                      name="age" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[employment_type]"
+                      dataType="wstr"
+                      length="100"
+                      name="employment_type" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[monthly_income]"
+                      dataType="wstr"
+                      length="100"
+                      name="monthly_income" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[credit_score]"
+                      dataType="wstr"
+                      length="100"
+                      name="credit_score" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[purchase_amount]"
+                      dataType="wstr"
+                      length="100"
+                      name="purchase_amount" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[product_category]"
+                      dataType="wstr"
+                      length="100"
+                      name="product_category" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[bnpl_installments]"
+                      dataType="wstr"
+                      length="100"
+                      name="bnpl_installments" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[repayment_delay_days]"
+                      dataType="wstr"
+                      length="100"
+                      name="repayment_delay_days" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[missed_payments]"
+                      dataType="wstr"
+                      length="100"
+                      name="missed_payments" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[default_flag]"
+                      dataType="wstr"
+                      length="100"
+                      name="default_flag" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[app_usage_frequency]"
+                      dataType="wstr"
+                      length="100"
+                      name="app_usage_frequency" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[location]"
+                      dataType="wstr"
+                      length="100"
+                      name="location" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[transaction_date]"
+                      dataType="wstr"
+                      length="100"
+                      name="transaction_date" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[debt_to_income_ratio]"
+                      dataType="wstr"
+                      length="100"
+                      name="debt_to_income_ratio" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[risk_score]"
+                      dataType="wstr"
+                      length="100"
+                      name="risk_score" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat].ExternalColumns[customer_segment]"
+                      dataType="wstr"
+                      length="100"
+                      name="customer_segment" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie d'erreur de source de fichier plat]"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de source de fichier plat">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie d'erreur de source de fichier plat].Columns[Colonne de sortie d'erreur de source de fichier plat]"
+                      codePage="1252"
+                      dataType="text"
+                      description="Colonne de sortie d'erreur de source de fichier plat"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie d'erreur de source de fichier plat].Columns[Colonne de sortie d'erreur de source de fichier plat]"
+                      name="Colonne de sortie d'erreur de source de fichier plat" />
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DFT_Load_CSV_to_Staging.Paths[Sortie de source de fichier plat]"
+              endId="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL.Inputs[Entrée de destination OLE DB]"
+              name="Sortie de source de fichier plat"
+              startId="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV.Outputs[Sortie de source de fichier plat]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\SQL_Truncate_Staging"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Tâche d'exécution de requêtes SQL"
+      DTS:DTSID="{671DD422-CAA0-4B76-8297-718667833F61}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL_Truncate_Staging"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{3308909B-D91F-4AC0-82B4-1BF3F599C33C}"
+          SQLTask:SqlStatementSource="TRUNCATE TABLE dbo.BNPL;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Contrainte]"
+      DTS:CreationName=""
+      DTS:DTSID="{1DA23EC8-0745-4B20-A885-ED8B861E176A}"
+      DTS:From="Package\SQL_Truncate_Staging"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Contrainte"
+      DTS:To="Package\DFT_Load_CSV_to_Staging" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--Cette section CDATA contient des informations sur la disposition du package. Elle comprend des informations telles que les coordonnées (x,y), la largeur et la hauteur.-->
+<!--Si vous modifiez manuellement cette section et commettez une erreur, vous pouvez la supprimer. -->
+<!--Le package pourra toujours se charger normalement, mais les informations de disposition précédente seront perdues et le concepteur réorganisera automatiquement les éléments sur l'aire de conception.-->
+<Objects
+  Version="8">
+  <!--Chaque nœud ci-dessous contiendra des propriétés qui n'affectent pas le comportement d'exécution.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="210.4,41.6"
+          Id="Package\DFT_Load_CSV_to_Staging"
+          TopLeft="11.3333330146141,99.0999993491173" />
+        <NodeLayout
+          Size="187.2,41.6"
+          Id="Package\SQL_Truncate_Staging"
+          TopLeft="14.1666658926342,16.4666665521595" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Contrainte]"
+          TopLeft="107.766665892634,58.0666665521595">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="8.76666712197991,41.0333327969577"
+              Start="0,0"
+              End="8.76666712197991,33.5333327969577">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,16.5166663984789" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,16.5166663984789"
+                    Point2="0,20.5166663984789"
+                    Point3="4,20.5166663984789" />
+                  <mssgle:LineSegment
+                    End="4.76666712197991,20.5166663984789" />
+                  <mssgle:CubicBezierSegment
+                    Point1="4.76666712197991,20.5166663984789"
+                    Point2="8.76666712197991,20.5166663984789"
+                    Point3="8.76666712197991,24.5166663984789" />
+                  <mssgle:LineSegment
+                    End="8.76666712197991,33.5333327969577" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\DFT_Load_CSV_to_Staging">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="160,41.6"
+          Id="Package\DFT_Load_CSV_to_Staging\SRC_BNPL_CSV"
+          TopLeft="5.5,5.5" />
+        <NodeLayout
+          Size="172.8,41.6"
+          Id="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL"
+          TopLeft="12.5000003427267,83.4999992847443" />
+        <EdgeLayout
+          Id="Package\DFT_Load_CSV_to_Staging.Paths[Sortie de source de fichier plat]"
+          TopLeft="85.5,47.1">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="13.4000003427267,36.3999992847443"
+              Start="0,0"
+              End="13.4000003427267,28.8999992847443">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,14.1999996423722" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,14.1999996423722"
+                    Point2="0,18.1999996423722"
+                    Point3="4,18.1999996423722" />
+                  <mssgle:LineSegment
+                    End="9.40000034272671,18.1999996423722" />
+                  <mssgle:CubicBezierSegment
+                    Point1="9.40000034272671,18.1999996423722"
+                    Point2="13.4000003427267,18.1999996423722"
+                    Point3="13.4000003427267,22.1999996423722" />
+                  <mssgle:LineSegment
+                    End="13.4000003427267,28.8999992847443" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Load_CSV_to_Staging\DST_Staging_BNPL">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
